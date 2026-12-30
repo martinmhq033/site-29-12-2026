@@ -1,0 +1,1 @@
+copy /B *.jpg + *.rar stegno.jpg
